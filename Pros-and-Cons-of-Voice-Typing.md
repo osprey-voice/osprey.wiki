@@ -2,9 +2,9 @@
 
 - It works for people who can't use their hands
 - It introduces a new way of thinking about issuing computer commands that is not restricted to a keyboard and mouse
-    - provides a large command space
-    - commands can be issued more naturally with language
-    - allows for using voice macros for issuing repetitive commands
+	- provides a large command space
+	- commands can be issued more naturally with language
+	- allows for using voice macros for issuing repetitive commands
 - Issuing commands can be relatively fast if commands are chained together
 - Dictation can be very fast as long as you don't run into homophones
 
