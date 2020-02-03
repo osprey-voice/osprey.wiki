@@ -14,7 +14,7 @@
 - It's different and it takes some getting used to
 - It really only works when you're in a private space
 - You can't type and chat with somebody at the same time
-- NLP doesn't always give you exact results and is still relatively new
+- NLP doesn't always give you good and reliable results and is still relatively new
 - You can't really control the mouse
 - You need a decent microphone
 - You need to be running a voice typing program for it to work
