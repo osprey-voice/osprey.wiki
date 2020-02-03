@@ -17,3 +17,4 @@
 - Natural language processing doesn't always give you exact results and is still relatively new
 - You can't really control the mouse
 - You need a decent microphone
+- You need to be running a voice typing program for it to work
