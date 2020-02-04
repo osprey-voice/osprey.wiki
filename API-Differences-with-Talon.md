@@ -13,6 +13,7 @@
 - `Str` has been changed to `insert` and it does the insertion immediately instead of returning a call back
 - `Rep` has been changed to `repeat` and it does the repetition immediately instead of returning a call back
 - `press` has been changed so that the key separator is now ' ' instead of '-'
+- `ContextGroup`s are now loaded automatically so you don't need to call `ContextGroup.load()`
 
 ### Removed
 
