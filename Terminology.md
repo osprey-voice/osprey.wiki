@@ -1,0 +1,20 @@
+- acoustic model: A model fed to a speech engine. Has a fixed vocabulary. Generated from a large amount of speech data. Requires a large amount of compute resources to train. Speech engines usually offer some pre-trained models. Can vary greatly in size, capability, and vocabulary. Each model only works for one language. Have to use a different model for command mode and speech mode to adjust the vocabulary.
+- ASR: Automatic Speech Recognition
+- BERT: A pre-trained language model from Google that can be applied to a large array of NLP tasks.
+- Common Voice:
+- decoding:
+	- online decoding:
+	- offline decoding:
+- FST:
+- GPT-2: A pre-trained language model from OpenAI that can be used to predict and generate text.
+- language model:
+- LibriSpeech:
+- modes
+	- command mode: When dictating commands. Used for general computer usage and programming. This is the default mode.
+	- speech mode: When dictating natural language like words, phrases, and sentences.
+- NFA:
+- RTF:
+- TER:
+- VAD:
+- vocabulary: The set of words that a voice engine can transcribe with a given speech model. In command mode, the vocabulary should match the set of possible commands while in speech mode the vocabulary should be as large as possible.
+- WER:

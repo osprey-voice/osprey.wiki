@@ -28,11 +28,17 @@
 
 #### Cons
 
+- uses a custom neural-net toolkit
+	- there is some ongoing work to port it to PyTorch
+
 ### wav2letter
 
 #### Pros
 
 #### Cons
+
+- uses a custom neural-net toolkit
+- requires many GPUs to train
 
 ### Mozilla DeepSpeech
 
@@ -42,9 +48,7 @@
 
 ### PocketSphinx
 
-#### Pros
-
-#### Cons
+Deprecated in favor of using Kaldi with a lightweight model like one of [these](https://github.com/alphacep/kaldi-android-demo/releases).
 
 ### Dragon Dictation
 
