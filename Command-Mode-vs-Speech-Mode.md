@@ -12,5 +12,5 @@
 ## Composing Modes
 
 - Need to do one of the following:
-	- have one speech recognition engine with two models that we dynamically switch between
-	- use two different speech recognition engines with different models that we dynamically switch between
+	- dynamically switch between two models for one speech recognition engine
+	- dynamically switch between two different speech recognition engines each with a different model

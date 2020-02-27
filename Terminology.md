@@ -13,6 +13,7 @@
 - NFA:
 - phoneme: A phonetic unit of a language.
 - RTF:
+- SOTA: State Of The Art
 - speech recognition engine: Transcribes speech based on a given model.
 - STT: Speech To Text
 - TER:
@@ -22,8 +23,8 @@
 		- BERT: A pre-trained language model from Google that can be applied to a large array of NLP tasks.
 		- GPT-2: A pre-trained language model from OpenAI that can be used to predict and generate text.
 	- pronunciation model: Connects phonemes together to form words.
-	- speech recognition engine model: A model that is fed to a speech recognition engine. Includes several files including the above models. Each engine has its own model requirements and formats. Each engine usually offers some pre-trained models. Models are created by training on data using the engine they are intended for.
+	- speech recognition engine model (or just model): A model that is fed to a speech recognition engine. Includes several files including the above models. Each engine has its own model requirements and formats. Each engine usually offers some pre-trained models. Models are created by training on data using the engine they are intended for.
 - VAD: Voice Activity Detection
-- vocabulary: The set of words that a speech recognition engine can transcribe with a given speech model.
+- vocabulary: The set of words that a speech recognition engine can transcribe with a given model.
 - voice typing: Using your voice as a form of computer input.
 - WER: Word Error Rate
