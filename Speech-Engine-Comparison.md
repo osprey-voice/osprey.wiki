@@ -38,7 +38,7 @@
 #### Cons
 
 - uses a custom neural-net toolkit
-- requires many GPUs to train
+- requires a lot of resources and data to train
 
 ### Mozilla DeepSpeech
 
