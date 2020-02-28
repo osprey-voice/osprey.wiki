@@ -8,13 +8,15 @@
 	- online decoding: Streaming audio in chunks to be decoded in real time with multiple intermediate results and one final result.
 	- offline decoding: Decoding one chunk of audio and getting one result. If using offline decoding to transcribe a microphone stream, you have to use a VAD to segment the audio and then decode each segment.
 - enrollment/training: When an individual speaker reads text or vocabulary to a speech recognition system to fine-tune the system for that individual.
-- FST:
+- FSA: Finite State Acceptor. A modified version of an FST specifically for language models.
+- FST/WFST: (Weighted) Finite State Transducer. A modified version of a finite state machine that is commonly used in speech recognition to model certain types of data like grammars. Data models in this format commonly use the .fst file extension. This is what is searched during decoding to find a match.
 - grapheme: A sequence of words.
 - models:
 	- acoustic model: Models the relationship between an audio signal and phonemes.
-	- language model / grammar / decoding graph: A statistical model for a language that assigns probabilities to words and phrases based on the context. Also controls the vocabulary.
+	- language model / LM / FST: A statistical model for a language that assigns probabilities to words and phrases based on the context. Also controls the vocabulary.
 		- BERT: A pre-trained language model from Google that can be applied to a large array of NLP tasks.
 		- GPT-2: A pre-trained language model from OpenAI that can be used to predict and generate text.
+	- grammar / decoding graph: Similar to a language model except that the words and phrases are explicitly described. Also controls the vocabulary.
 	- pronunciation model: Connects phonemes together to form words.
 	- speech recognition engine model (or just model): A model that is fed to a speech recognition engine. Includes several files including the above models. Each engine has its own model requirements and formats. Each engine usually offers some pre-trained models. Models are created by training on data using the engine they are intended for.
 - modes
