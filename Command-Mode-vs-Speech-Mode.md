@@ -1,9 +1,10 @@
 ## Command Mode
 
 - Need to limit the vocabulary to only the words that appear in commands to improve accuracy.
-- Need to use a language model that either has no context based inference or only uses inference for the phrases in the commands.
+- Need to use a grammar instead of a language model.
 	- We don't really want too much context based inference in command mode since sequences of words in commands are kind of arbitrary.
-- The language model needs to be generated at runtime based on the commands in a user's configuration.
+	- We could also add the phrases in the commands to the grammar in addition to the words themselves.
+- The grammar needs to be generated at runtime based on the commands in a user's configuration.
 
 ## Speech Mode
 

@@ -6,6 +6,7 @@
 	- uses context based inference
 	- has a large vocabulary
 - supports a lot of languages
+- is very lightweight on resources since it runs on a remote server
 
 #### Cons
 
@@ -24,27 +25,35 @@
 
 ### Kaldi
 
+An older but up-to-date speech recognition engine that is a DNN-HMM hybrid.
+
 #### Pros
 
 #### Cons
 
-- uses a custom neural-net toolkit
-	- there is some ongoing work to port it to PyTorch
+- their best models (the chain models) use about 2GB of memory
+	- more lightweight models exist like [these](https://github.com/alphacep/kaldi-android-demo/releases)
 
 ### wav2letter
 
+A newer DNN speech recognition engine from Facebook.
+
 #### Pros
 
 #### Cons
 
-- uses a custom neural-net toolkit
-- requires a lot of resources and data to train
+- seems a little unapproachable from an end-user perspective
+	- there doesn't seem to be a nice and simple Python API
 
 ### Mozilla DeepSpeech
 
+A newer DNN speech recognition engine.
+
 #### Pros
 
 #### Cons
+
+- doesn't give the best results
 
 ### PocketSphinx
 
@@ -53,8 +62,6 @@ Deprecated in favor of using Kaldi with a lightweight model like one of [these](
 ### Dragon Dictation
 
 #### Pros
-
-- I hear it gives great results but I can't confirm because I've never tried it
 
 #### Cons
 
