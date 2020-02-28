@@ -12,7 +12,7 @@
 - grapheme: A sequence of words.
 - models:
 	- acoustic model: Models the relationship between an audio signal and phonemes.
-	- language model: A statistical model for a language that assigns probabilities to words and phrases based on the context.
+	- language model / grammar / decoding graph: A statistical model for a language that assigns probabilities to words and phrases based on the context. Also controls the vocabulary.
 		- BERT: A pre-trained language model from Google that can be applied to a large array of NLP tasks.
 		- GPT-2: A pre-trained language model from OpenAI that can be used to predict and generate text.
 	- pronunciation model: Connects phonemes together to form words.
