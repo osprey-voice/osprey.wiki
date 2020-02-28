@@ -7,6 +7,7 @@
 - decoding/transcribing: The process of converting audio to text.
 	- online decoding: Streaming audio in chunks to be decoded in real time with multiple intermediate results and one final result.
 	- offline decoding: Decoding one chunk of audio and getting one result. If using offline decoding to transcribe a microphone stream, you have to use a VAD to segment the audio and then decode each segment.
+- enrollment/training: When an individual speaker reads text or vocabulary to a speech recognition system to fine-tune the system for that individual.
 - FST:
 - grapheme: A sequence of words.
 - models:
@@ -24,6 +25,8 @@
 - RTF:
 - SOTA: State Of The Art
 - speech recognition engine: Transcribes speech based on a given model.
+- speaker dependent: Systems that use enrollment/training.
+- speaker independent: Systems that do not use enrollment/training.
 - STT: Speech To Text
 - TER:
 - VAD: Voice Activity Detection
