@@ -11,7 +11,7 @@
 #### Cons
 
 - proprietary
-- gets a little pricey if using it for command mode
+- isn't free
 - uses a remote server
 	- requires an internet connection
 	- probably adds some latency although it doesn't seem too bad
@@ -21,6 +21,7 @@
 	- uses context-based inference
 		- certain keywords having a harder time of being picked up depending on the context
 		- gives non-deterministic results based on the context
+	- gets a little pricey if using it a lot for command mode
 - at the mercy of Google since it's service-based
 
 ### Kaldi
@@ -29,12 +30,16 @@ An older but up-to-date speech recognition engine that is a DNN-HMM hybrid.
 
 #### Pros
 
+- there are a lot of models to choose from
+- works great for command mode
+	- can dynamically set the grammar
+- the medium size models work pretty well for speech mode
+	- the medium size models only use about a 1 GB of memory
+
 #### Cons
 
-- their best models (the chain models) use about 2GB of memory
-	- more lightweight models exist like [these](https://github.com/alphacep/kaldi-android-demo/releases)
-- the lightweight models are missing too much vocabulary for speech mode
-- the heavyweight model results are a little subpar for speech mode
+- the tiny models are missing too much vocabulary for speech mode
+- the large models take up a lot of memory, like 2 to 3.5 GB
 
 ### wav2letter
 
