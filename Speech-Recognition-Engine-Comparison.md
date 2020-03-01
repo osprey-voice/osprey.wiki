@@ -11,10 +11,10 @@
 #### Cons
 
 - proprietary
-- can be expensive over time
+- gets a little pricey if using it for command mode
 - uses a remote server
 	- requires an internet connection
-	- probably adds some latency
+	- probably adds some latency although it doesn't seem too bad
 - isn't great for command mode
 	- doesn't allow you to limit the vocabulary
 		- allows you to specify preferred phrases which helps but isn't good enough
