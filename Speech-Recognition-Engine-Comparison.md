@@ -33,6 +33,8 @@ An older but up-to-date speech recognition engine that is a DNN-HMM hybrid.
 
 - their best models (the chain models) use about 2GB of memory
 	- more lightweight models exist like [these](https://github.com/alphacep/kaldi-android-demo/releases)
+- the lightweight models are missing too much vocabulary for speech mode
+- the heavyweight model results are a little subpar for speech mode
 
 ### wav2letter
 
