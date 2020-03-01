@@ -43,7 +43,20 @@ A newer DNN speech recognition engine from Facebook.
 #### Cons
 
 - seems a little unapproachable from an end-user perspective
+	- seems mainly tailored to researchers
 	- there doesn't seem to be a nice and simple Python API
+- impractical to train models as a regular user since it needs so many GPUs
+
+### Picovoice Cheetah
+
+#### Pros
+
+- very lightweight
+
+#### Cons
+
+- has a weird license
+- doesn't give great results
 
 ### Mozilla DeepSpeech
 

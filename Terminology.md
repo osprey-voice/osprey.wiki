@@ -22,7 +22,7 @@
 - enrollment/training: When an individual speaker reads text or vocabulary to a speech recognition system to fine-tune the system for that individual.
 - FSA: Finite State Acceptor. A modified version of an FST specifically for language models.
 - FST/WFST: (Weighted) Finite State Transducer. A modified version of a finite state machine that is commonly used in speech recognition to model certain types of data like grammars. Data models in this format commonly use the .fst file extension. This is what is searched during decoding to find a match.
-- grapheme: A sequence of words.
+- grapheme: A sequence of one or more letters that describe a phoneme, like the letter c or the letters sh.
 - HMM: Hidden Markov Model. A more traditional and statistical way of building speech recognition engines. Requires less resources and time to train.
 - models:
 	- acoustic model: Models the relationship between an audio signal and phonemes.
