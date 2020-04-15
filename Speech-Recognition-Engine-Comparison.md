@@ -2,7 +2,7 @@
 
 #### Pros
 
-- is amazing for speech mode
+- is great for speech mode
 	- uses context based inference
 	- has a large vocabulary
 - supports a lot of languages
@@ -14,14 +14,14 @@
 - isn't free
 - uses a remote server
 	- requires an internet connection
-	- probably adds some latency although it doesn't seem too bad
+	- adds a decent amount of latency
 - isn't great for command mode
-	- doesn't allow you to limit the vocabulary
+	- doesn't allow you to specify a command graph
 		- allows you to specify preferred phrases which helps but isn't good enough
 	- uses context-based inference
 		- certain keywords having a harder time of being picked up depending on the context
 		- gives non-deterministic results based on the context
-	- gets a little pricey if using it a lot for command mode
+	- gets a little pricey if using it a lot
 - at the mercy of Google since it's service-based
 
 ### Kaldi
@@ -34,7 +34,7 @@ An older but up-to-date speech recognition engine that is a DNN-HMM hybrid.
 - works great for command mode
 	- can dynamically set the grammar
 - the medium size models work pretty well for speech mode
-	- the medium size models only use about a 1 GB of memory
+	- the medium size models only use about 1 GB of memory
 
 #### Cons
 
@@ -52,7 +52,7 @@ A newer DNN speech recognition engine from Facebook.
 - seems a little unapproachable from an end-user perspective
 	- seems mainly tailored to researchers
 	- there doesn't seem to be a nice and simple Python API
-- impractical to train models as a regular user since it needs so many GPUs
+- impractical to train models as a regular user since it needs a lot of GPUs
 
 ### Picovoice Cheetah
 
