@@ -1,13 +1,15 @@
 ## Voice Typing
 
 - action: What gets executed when a transcription matches a rule in an Osprey script.
-- command: A pairing of a rule and action.
+- command: A pairing of a rule and an action.
+- grammar: The set of rules that are active and that a transcript can be matched against.
+- grammar complexity: A measure of the complexity of a grammar based on the number of rules and how complex the patterns are.
+- match: A result passed to an action with information based on the rule that was matched and the transcript.
 - modes
 	- command mode: When dictating commands. Used for general computer usage and programming. This is the default mode.
 	- speech mode: When dictating natural language like words, phrases, and sentences.
 - Osprey script: A Python file that includes user-specified commands and is loaded by Osprey at runtime.
-- rule: A pattern of words that a transcription is matched against.
-- transcript: A sequence of words that a speech recognition engine generates based on some audio.
+- rule: A pattern of words that a transcription is matched against that maps to an action.
 - voice typing: Using your voice as a form of computer input.
 
 ## Speech Recognition
@@ -45,6 +47,7 @@
 - speaker independent: Systems that do not use enrollment/training.
 - STT: Speech To Text
 - TER: Total Error Rate
+- transcript: A sequence of words that a speech recognition engine generates based on some audio.
 - VAD: Voice Activity Detection
 - vocabulary: The set of words that a speech recognition engine can transcribe with a given model.
 - WER: Word Error Rate
