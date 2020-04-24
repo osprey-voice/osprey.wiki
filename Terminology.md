@@ -1,11 +1,13 @@
 ## Voice Typing
 
-- action: What gets executed when the transcript matches a rule in an Osprey script.
+- action: What gets executed when a transcription matches a rule in an Osprey script.
+- command: A pairing of a rule and action.
 - modes
 	- command mode: When dictating commands. Used for general computer usage and programming. This is the default mode.
 	- speech mode: When dictating natural language like words, phrases, and sentences.
-- Osprey script: A Python file that includes user-specified rules and actions and is loaded by Osprey at runtime.
-- rule: A regex that the transcript is matched against.
+- Osprey script: A Python file that includes user-specified commands and is loaded by Osprey at runtime.
+- rule: A pattern of words that a transcription is matched against.
+- transcript: A sequence of words that a speech recognition engine generates based on some audio.
 - voice typing: Using your voice as a form of computer input.
 
 ## Speech Recognition
