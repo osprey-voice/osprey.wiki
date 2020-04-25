@@ -1,5 +1,3 @@
-Ways to improve accuracy:
-
 - Get a good microphone setup. Check out [Microphone-Recommendations](Microphone-Recommendations.md) to get started. You're probably going to want to spend at least $100 to $200 to get something that you're productive with.
 - Work on chaining commands together. Be mindful of the things that prevent you from chaining commands so that you can work on those things.
 - Pronounce words clearly and fully, especially trailing plosives like the 't' in 'dot'. Also, make sure to pronounce words individually and not slur words together like combining 'word' and 'do' into 'wordoo'.
