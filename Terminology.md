@@ -23,6 +23,7 @@
 	- speaker dependent: Systems that use enrollment/training.
 	- speaker independent: Systems that do not use enrollment/training.
 - model:
+	- language model:
 - RTF: Real Time Factor. Measures how quickly a speech recognition engine is able to return results.
 - SOTA: State Of The Art
 - speech recognition engine: Transcribes speech from some given audio based on a given model.

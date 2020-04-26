@@ -7,7 +7,6 @@
 	- allows for using voice macros for issuing repetitive commands
 - Issuing commands can be relatively fast if commands are chained together
 - Dictation can be very fast especially when using a good model
-- You can voice type without having to sit at a desk
 
 ### Cons
 
