@@ -1,6 +1,6 @@
 ### Pros
 
-- It works for people who can't use their hands
+- It works for people who can't do regular typing
 - It introduces a new way of thinking about issuing computer commands that is not restricted to a keyboard and mouse
 	- provides a large command space
 	- commands can be issued more naturally with language
@@ -15,4 +15,6 @@
 - You can't type and talk with somebody at the same time
 - You need a decent microphone
 - You need to be running a voice typing program for it to work
-- Most voice engines don't have great support for languages other than English
+- Open source speech recognition is still somewhat in its early stages
+	- Most voice engines don't have great support for languages other than English
+	- Models can take up a lot of memory
