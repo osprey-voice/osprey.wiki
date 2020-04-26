@@ -1,0 +1,3 @@
+- Osprey is an application while Caster is just a collection of scripts that are loaded through Dragonfly
+- Caster uses the Dragonfly API whereas Osprey provides its own API that is built on top of Dragonfly
+- 
