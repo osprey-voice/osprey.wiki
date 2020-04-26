@@ -6,16 +6,14 @@
 	- commands can be issued more naturally with language
 	- allows for using voice macros for issuing repetitive commands
 - Issuing commands can be relatively fast if commands are chained together
-- Dictation can be very fast as long as you don't run into homophones
+- Dictation can be very fast especially when using a good model
+- You can voice type without having to sit at a desk
 
 ### Cons
 
-- Dealing with homophones is a nightmare
 - It's different and takes some getting used to
 - It's really only usable when you're in a private space
 - You can't type and talk with somebody at the same time
-- NLP doesn't always give you good and reliable results and is still relatively new
-- You can't control the mouse
 - You need a decent microphone
 - You need to be running a voice typing program for it to work
 - Most voice engines don't have great support for languages other than English
