@@ -5,7 +5,7 @@
 ### Changed
 
 - `Context.keymap` changed to `Context.set_commands`
-- `Context.list` changed to `Context.set_lists` and it now takes a dict of lists instead of just one list
+- `Context.list` changed to `Context.set_choices` and it now takes a dict of lists instead of just one list
 - Specifying a list in a rule has changed from `{context.list}` to `<list>`
 - `Str` has been changed to `insert` and it's now just a regular function instead of creating and returning a callback
 - `Rep` has been changed to `repeat` and it's not just a regular function instead of creating and returning a callback

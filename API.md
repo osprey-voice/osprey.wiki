@@ -28,7 +28,7 @@ https://github.com/osprey-voice/osprey/blob/master/osprey/config.py
 - `<n>`
 - `<{list}>`
 
-#### `Context.set_lists(dict[str: list])`
+#### `Context.set_choices(dict[str: list])`
 
 ### ContextGroup
 
