@@ -1,24 +1,59 @@
-`Context(str, context_group=default_context_group)`
-`Context.set_rules(dict[str: lambda])`
-`Context.set_lists(dict[str: list])`
+## osprey.config
 
-`ContextGroup(str)`
+#### `set_config(dict)`
 
-`insert(str)`
+https://github.com/osprey-voice/osprey/blob/master/osprey/config.py
 
-`press(str)`
+## osprey.control
 
-`open(str)`
+#### `quit_program()`
 
-`repeat(int)`
+## osprey.open
 
-`set_config(dict)`
+#### `open(str)`
 
-`undo_insert()`
+## osprey.voice
 
+### Context
 
-`context_groups: dict[str: ContextGroup]`
+#### `Context(str, context_group=default_context_group)`
 
-`default_context_group: ContextGroup`
+#### `Context.set_commands(dict[str: lambda(dict[str: int|list|str])])`
 
-`IS_WAYLAND_RUNNING: bool`
+- `[]`
+- `(|)`
+- `*`
+- `+`
+- `<phrase>`
+- `<n>`
+- `<{list}>`
+
+#### `Context.set_lists(dict[str: list])`
+
+### ContextGroup
+
+#### `ContextGroup(str)`
+
+#### `ContextGroup.enable()`
+
+#### `ContextGroup.disable()`
+
+### Keypress
+
+#### `insert(str)`
+
+#### `press(str)`
+
+https://github.com/osprey-voice/osprey/blob/master/osprey/keys.py
+
+#### `repeat(int)`
+
+#### `undo_insert()`
+
+### Variables
+
+#### `context_groups: dict[str: ContextGroup]`
+
+#### `default_context_group: ContextGroup`
+
+#### `IS_WAYLAND_RUNNING: bool`
