@@ -2,15 +2,21 @@
 
 #### `set_config(dict)`
 
-https://github.com/osprey-voice/osprey/blob/master/osprey/config.py
+Set any config options.
+The list of config options and their defaults is available at https://github.com/osprey-voice/osprey/blob/master/osprey/config.py.
+Only the options that you want to change need to be provided, the rest will be provided from the default.
 
 ## osprey.control
 
 #### `quit_program()`
 
+Quits Osprey.
+
 ## osprey.open
 
 #### `open(str)`
+
+Opens a given file with the default program.
 
 ## osprey.voice
 
@@ -42,13 +48,22 @@ https://github.com/osprey-voice/osprey/blob/master/osprey/config.py
 
 #### `insert(str)`
 
+Inserts a given string by pressing one key at a time.
+
 #### `press(str)`
 
-https://github.com/osprey-voice/osprey/blob/master/osprey/keys.py
+Presses a key or key combination.
+The list of keys supported is available at: https://github.com/osprey-voice/osprey/blob/master/osprey/keys.py.
+Uppercase letters are also supported.
+Key modifiers are separated by a space.
 
 #### `repeat(int)`
 
+Repeats the previous `insert` or `press` a given number of times.
+
 #### `undo_insert()`
+
+Undoes the previous `insert` by pressing `Backspace` the same number of times as the length of the previously inserted string.
 
 ### Variables
 
