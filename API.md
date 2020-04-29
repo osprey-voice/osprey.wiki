@@ -26,7 +26,7 @@ https://github.com/osprey-voice/osprey/blob/master/osprey/config.py
 - `+`
 - `<phrase>`
 - `<n>`
-- `<{list}>`
+- `<{choice}>`
 
 #### `Context.set_choices(dict[str: list])`
 

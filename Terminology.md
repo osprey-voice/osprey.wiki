@@ -1,6 +1,7 @@
 ## Voice Typing
 
 - action: What gets executed when a transcription matches a rule in an Osprey script.
+- choice:
 - command: A pairing of a rule and an action.
 - grammar: The set of rules that are active and that a transcript can be matched against.
 - grammar complexity: A measure of the complexity of a grammar based on the number of rules and how complex the patterns are.
