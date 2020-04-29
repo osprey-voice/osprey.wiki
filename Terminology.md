@@ -1,6 +1,7 @@
 ## Voice Typing
 
 - action: What gets executed when a transcription matches a rule in an Osprey script.
+- CCR: Continuous Command Recognition.
 - choice:
 - command: A pairing of a rule and an action.
 - grammar: The set of rules that are active and that a transcript can be matched against.
