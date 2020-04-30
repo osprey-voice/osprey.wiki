@@ -22,19 +22,41 @@ Opens a given file with the default program.
 
 ### Context
 
+A collection of commands that can be enabled and disabled based on some conditions.
+
 #### `Context(str, context_group=default_context_group)`
+
+Initialize a `Context` object with a given name.
+If another `Context` is later initialized with the same name, it will overwrite the previous one.
 
 #### `Context.set_commands(dict[str: lambda(dict[str: int|list|str])])`
 
-- `[]`
-- `(|)`
-- `*`
-- `+`
-- `<phrase>`
-- `<n>`
-- `<{choice}>`
+Set the rule/action pairs for the Context.
+A rule is a pattern of words with some additional syntax.
+
+The additional syntax includes:
+
+- `[words]`: these words become optional
+- `(words1|words2)`: either words1 or words2 can match, but not both
+
+If a rule is matched, its corresponding action will be called with a match parameter.
+The match parameter is a `dict` of elements corresponding to the matched value of a placeholder.
+
+A placeholder is an element with angle brackets and can be one of the following:
+
+- `<phrase>`: a `str` of spoken words
+- `<n>`: an `int` from 0 to 100
+- `<{choice}>`: a `str` of one of the items of a choice
+
+A placeholder can optionally be followed by one of:
+
+- `*`: a `list` of 0 or more of the placeholder
+- `+`: a `list` of 1 or more of the placeholder
 
 #### `Context.set_choices(dict[str: list])`
+
+Set the choices for the `Context`.
+Choices can be accessed from any rule of the `Context` with the `<{choice}>` syntax.
 
 ### ContextGroup
 

@@ -4,6 +4,7 @@
 - CCR: Continuous Command Recognition.
 - choice:
 - command: A pairing of a rule and an action.
+- element:
 - grammar: The set of rules that are active and that a transcript can be matched against.
 - grammar complexity: A measure of the complexity of a grammar based on the number of rules and how complex the patterns are.
 - keywords:
@@ -11,6 +12,7 @@
 - modes
 	- command mode: When dictating commands. Used for general computer usage and programming. This is the default mode.
 	- speech mode: When dictating natural language like words, phrases, and sentences.
+- placeholder:
 - Osprey script: A Python file that includes user-specified commands and is loaded by Osprey at runtime.
 - rule: A pattern of words that a transcription is matched against that maps to an action.
 - voice typing: Using your voice as a form of computer input.
