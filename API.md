@@ -78,6 +78,7 @@ Presses a key or key combination.
 The list of keys supported is available at: https://github.com/osprey-voice/osprey/blob/master/osprey/keys.py.
 Uppercase letters are also supported.
 Key modifiers are separated by a space.
+On macOS, `Ctrl` is converted to the `Command` key.
 
 #### `repeat(int)`
 
