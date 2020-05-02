@@ -1,12 +1,12 @@
 ## Voice Typing
 
 - action: The callback that gets executed when a transcript matches a certain rule.
-- CCR: Continuous Command Recognition.
+- CCR: Continuous Command Recognition. A feature of a voice typing program that allows users to speak several commands consecutively without having to pause between each.
 - choice: A grammar element and placeholder that can match one of several predefined words.
 - command: A pairing of a rule and an action.
-- grammar: A nested tree of grammar elements that a rule is compiled to. Also used to refer to the collection of all available rules that a transcript can be matched against.
+- grammar: A nested tree of grammar elements that a rule is compiled into. Also used to refer to the collection of all available rules that a transcript can be matched against.
 - grammar complexity: A measure of the complexity of a grammar based on the number of rules and how complex the patterns are.
-- grammar element:
+- grammar element: A building block of a grammar. There are different types of grammar elements that allow for building different patterns.
 - keyword: A word literal that is specified in a rule.
 - match object: A result passed to an action with information based on the rule that was matched and the transcript.
 - modes
@@ -19,7 +19,7 @@
 
 ## Speech Recognition
 
-- ASR: Automatic Speech Recognition
+- ASR: Automatic Speech Recognition. Another term for speech recognition.
 - decoding/transcribing: The process of converting audio to text.
 	- online decoding: Streaming audio in chunks to be decoded in real time with multiple intermediate results and one final result.
 	- offline decoding: Decoding one chunk of audio and getting one result. If using offline decoding to transcribe a microphone stream, you have to use a VAD to segment the audio and then decode each segment.
