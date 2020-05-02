@@ -36,3 +36,7 @@
 - VAD: Voice Activity Detection
 - vocabulary: The set of words that a speech recognition engine can transcribe with a given model.
 - WER: Word Error Rate. The frequency of incorrectly transcribed words by a speech recognition engine with a given model. A measurement of accuracy.
+
+## Microphones
+
+- cardioid:
