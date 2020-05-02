@@ -1,20 +1,20 @@
 ## Voice Typing
 
-- action: What gets executed when a transcription matches a rule in an Osprey script.
+- action: The callback that gets executed when a transcript matches a certain rule.
 - CCR: Continuous Command Recognition.
-- choice:
+- choice: A grammar element and placeholder that can match one of several predefined words.
 - command: A pairing of a rule and an action.
-- element:
-- grammar: The set of rules that are active and that a transcript can be matched against.
+- grammar: A nested tree of grammar elements that a rule is compiled to. Also used to refer to the collection of all available rules that a transcript can be matched against.
 - grammar complexity: A measure of the complexity of a grammar based on the number of rules and how complex the patterns are.
-- keywords:
-- match: A result passed to an action with information based on the rule that was matched and the transcript.
+- grammar element:
+- keyword: A word literal that is specified in a rule.
+- match object: A result passed to an action with information based on the rule that was matched and the transcript.
 - modes
 	- command mode: When dictating commands. Used for general computer usage and programming. This is the default mode.
 	- speech mode: When dictating natural language like words, phrases, and sentences.
-- placeholder:
+- placeholder: A grammar element that acts as a variable for certain words. The value of a placeholder is added to the match object.
 - Osprey script: A Python file that includes user-specified commands and is loaded by Osprey at runtime.
-- rule: A pattern of words that a transcription is matched against that maps to an action.
+- rule: A pattern of words and placeholders that a transcript is matched against that maps to an action.
 - voice typing: Using your voice as a form of computer input.
 
 ## Speech Recognition
