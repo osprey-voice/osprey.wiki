@@ -1,5 +1,5 @@
 - Osprey is an application while Caster is a collection of scripts that are loaded through Dragonfly
-- Caster uses the Dragonfly API whereas Osprey provides its own API that is built on top of Dragonfly
+- Caster uses the Dragonfly API whereas Osprey provides its own simplified API that is built on top of Dragonfly
 - Osprey supports displaying the transcripts as desktop notifications
 - Osprey has an applet
 - Osprey is much more modular with its configurations
