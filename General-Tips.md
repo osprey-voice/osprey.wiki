@@ -3,4 +3,5 @@
 - do all of your text editing in your editor and then copy it to wherever you need it
 - alias your shell commands to something shorter, like changing `git` to `g`
 - use ergonomic shell utilities like fish shell and fzf
-- make sure to use code snippets and autocompletion
+- reduce the amount of code you need to write with code snippets, autocompletion, and refactoring tools
+- reduce repetition with vim macros and search and replace
