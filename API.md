@@ -18,6 +18,12 @@ Quits Osprey.
 
 Opens a given file with the default program.
 
+#### `open_config_dir()`
+
+#### `open_history_file()`
+
+#### `open_log_file()`
+
 ## osprey.voice
 
 ### Context
