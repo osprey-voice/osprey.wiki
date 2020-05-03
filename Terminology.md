@@ -7,7 +7,7 @@
 - grammar: A nested tree of grammar elements that a rule is compiled into. Also used to refer to the collection of all available rules that a transcript can be matched against.
 - grammar complexity: A measure of the complexity of a grammar based on the number of rules and how complex the patterns are.
 - grammar element: A building block of a grammar. There are different types of grammar elements that allow for building different patterns.
-- keyword: A word literal that is specified in a rule.
+- keyword: Any word that appear in a rule, including words in a choice element.
 - match object: A result passed to an action with information based on the rule that was matched and the transcript.
 - modes
 	- command mode: When dictating commands. Used for general computer usage and programming. This is the default mode.

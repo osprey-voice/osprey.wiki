@@ -15,7 +15,7 @@
 - The default `ContextGroup` has been renamed from `talon` to `default_context_group`
 - `ContextGroup`s are now loaded automatically so you don't need to call `ContextGroup.load()`
 - `<dgndictation>` and its variations has been replaced with `<phrase>`
-- Some of the keys have been changed. Check out the API documentation for the specifics.
+- Some of the keys have been changed. Check out the [API documentation](API#pressstr) for the specifics.
 
 ### Removed
 
