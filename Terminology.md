@@ -10,12 +10,12 @@
 - keyword: Any word that appear in a rule, including words in a choice element.
 - match object: A result passed to an action with information based on the rule that was matched and the transcript.
 - modes
-	- command mode: When dictating commands. Used for general computer usage and programming. This is the default mode.
-	- speech mode: When dictating natural language like words, phrases, and sentences.
+	- command mode: When speaking predefined commands. Used for general computer usage and voice typing. This is the default mode.
+	- dictation mode: When dictating natural language like words, phrases, and sentences. This mode is embedded within certain commands.
 - placeholder: A grammar element that acts as a variable for certain words. The value of a placeholder is added to the match object.
 - Osprey script: A Python file that includes user-specified commands and is loaded by Osprey at runtime.
 - rule: A pattern of words and placeholders that a transcript is matched against that maps to an action.
-- voice typing: Using your voice as a form of computer input.
+- voice typing: Using your voice to control your computer with key presses, commands, and dictation.
 
 ## Speech Recognition
 
