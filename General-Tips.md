@@ -5,3 +5,9 @@
 - use ergonomic shell utilities like fish shell and fzf
 - reduce the amount of code you need to write with code snippets, autocompletion, and refactoring tools
 - reduce repetition with vim macros and search and replace
+- text manipulation and navigation outside of vim mode
+	- `Home` and `End` for jumping to the beginning and end of the line
+	- `PageUp` and `PageDown` for jumping a page up and down
+	- `Ctrl+{Home,End}` for jumping to the beginning and end of the document
+	- `Ctrl+{Left,Right}` for jumping left and right an entire word
+	- prepend a navigation commands with `Shift` to select that section of text
