@@ -25,3 +25,4 @@
 
 - Osprey is open source
 - Osprey uses Kaldi while Talon uses wav2letter and Dragon Dictation
+- Osprey uses the platform specific config directory while Talon uses `~/.talon`
