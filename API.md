@@ -52,6 +52,7 @@ The match parameter is a `dict` of elements corresponding to the matched value o
 
 A placeholder is an element with angle brackets and can be one of the following:
 
+- `<word>`: a `str` of one spoken word
 - `<phrase>`: a `str` of spoken words
 - `<n>`: an `int` from 0 to 100
 - `<{choice}>`: a `str` of one of the items of a choice
