@@ -12,6 +12,8 @@ Only the options that you want to change need to be provided, the rest will be p
 
 Quits Osprey.
 
+#### `reload_scripts()`
+
 ## osprey.open
 
 #### `open(str)`
