@@ -2,7 +2,7 @@
 - use the browser with a vim mode extension
 - do all of your text editing in your editor and then copy it to wherever you need it
 - alias your shell commands to something shorter, like changing `git` to `g`
-- use ergonomic shell utilities like fish shell and fzf
+- use ergonomic shell utilities like fish shell, lazygit, and fzf
 - reduce the amount of code you need to write with code snippets, autocompletion, and refactoring tools
 - reduce repetition with vim macros and search and replace
 - text manipulation and navigation outside of vim mode

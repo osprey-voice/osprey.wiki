@@ -14,6 +14,7 @@
 - `press` has been changed so that the key separator is now ' ' instead of '-'
 - The default `ContextGroup` has been renamed from `talon` to `default_context_group`
 - `ContextGroup`s are now loaded automatically so you don't need to call `ContextGroup.load()`
+- `<dgnwords>` has been replaced with `<word>`
 - `<dgndictation>` and its variations has been replaced with `<phrase>`
 - Some of the keys have been changed. Check out the [API documentation](API#pressstr) for the specifics.
 
