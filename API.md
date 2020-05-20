@@ -62,6 +62,8 @@ A placeholder can optionally be followed by one of:
 - `*`: a `list` of 0 or more of the placeholder
 - `+`: a `list` of 1 or more of the placeholder
 
+If a placeholder is made optional and is not matched in a given transcript, its value in the match parameter is set to `None`.
+
 #### `Context.set_choices(dict[str: list])`
 
 Set the choices for the `Context`.
