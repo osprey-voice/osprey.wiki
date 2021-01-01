@@ -1,4 +1,0 @@
-- Get a good microphone setup. Check out [Microphone-Recommendations](Microphone-Recommendations.md) to get started.
-- Pronounce words clearly and fully, especially trailing plosives like the 't' in 'dot'. Also, make sure to pronounce words individually and not slur words together like combining 'word' and 'do' into 'wordoo'.
-- Use good keywords that are unique and preferably end in a plosive like 'p' and 't'. Also, it's sometimes better to use keywords with more syllables if they end up matching more often.
-- Practice: issuing commands using voice typing is a skill just like any other. It's also quite different from regular typing and it takes some getting used to.

@@ -1,2 +1,0 @@
-- take breaks
-- stay hydrated
