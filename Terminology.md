@@ -1,21 +1,22 @@
 ## Voice Typing
 
 - action: The callback that gets executed when a transcript matches a certain rule.
+- audio:
+	- erroneous audio: Non voice audio that gets randomly picked up by the microphone such as breathing or background noise that should be filtered out.
+	- voice audio: Audio from speaking that should be picked up by the voice typing program and converted into a command.
 - CCR: Continuous Command Recognition. A feature of a voice typing program that allows users to speak several commands consecutively without having to pause between each.
 - choice: A grammar element and placeholder that can match one of several predefined words.
 - command: A pairing of a rule and an action.
+- dictation: When dictating natural language like words, phrases, or sentences as part of a command.
 - grammar: A nested tree of grammar elements that a rule is compiled into. Also used to refer to the collection of all available rules that a transcript can be matched against.
 - grammar complexity: A measure of the complexity of a grammar based on the number of rules and how complex the patterns are.
 - grammar element: A building block of a grammar. There are different types of grammar elements that allow for building different patterns.
 - keyword: Any word that appear in a rule, including words in a choice element.
 - match object: A result passed to an action with information based on the rule that was matched and the transcript.
-- modes
-	- command mode: When speaking predefined commands. Used for general computer usage and voice typing. This is the default mode.
-	- dictation mode: When dictating natural language like words, phrases, and sentences. This mode is embedded within certain commands.
 - placeholder: A grammar element that acts as a variable for certain words. The value of a placeholder is added to the match object.
-- Osprey script: A Python file that includes user-specified commands and is loaded by Osprey at runtime.
 - rule: A pattern of words and placeholders that a transcript is matched against that maps to an action.
 - voice typing: Using your voice to control your computer with key presses, commands, and dictation.
+- voice typing program: A desktop program that allows you to do voice typing.
 
 ## Speech Recognition
 
@@ -40,3 +41,7 @@
 ## Microphones
 
 - cardioid:
+
+## Osprey
+
+- Osprey script: A Python file that includes user-specified commands and is loaded by Osprey at runtime.
