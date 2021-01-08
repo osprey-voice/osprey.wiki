@@ -24,6 +24,14 @@ Tips for improving accuracy:
 
 Tips for preventing voice strain:
 
+- use your voice in as natural of a way as possible
+	- speak in a natural voice with natural intonation rather than a robotic monotonous voice
+	- chain commands together more in a more natural and fluid way rather than short bursts of choppy independent commands
+	- cut down on repetitive voice usage
+- develop an efficient workflow
+- get a good microphone
+- don't speak too loudly, you should be speaking in a slightly quieter voice than normal
+- don't whisper, whispering is actually very straining on your voice
 - take breaks
 - stay hydrated
 
